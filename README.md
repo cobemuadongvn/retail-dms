@@ -1,6 +1,5 @@
 <div align="center">
   <h1>Retail Distribution Management System (Retail-DMS)</h1>
-  <p><b>BA/Implementation Portfolio Project</b></p>
   <p><i>Hệ thống quản lý phân phối bán lẻ: Sales tạo đơn → Manager duyệt → Warehouse xuất hàng → cập nhật tồn kho/doanh thu</i></p>
 
   <p>
@@ -15,17 +14,7 @@
 
 ## 1. Project Overview
 
-**Retail-DMS** là một web application mô phỏng hệ thống quản lý phân phối bán lẻ. Project được xây dựng theo hướng **Business Analyst / Implementation Intern portfolio**, không chỉ có prototype chạy được mà còn có bộ tài liệu phân tích nghiệp vụ đi kèm.
-
-Project phù hợp để ứng tuyển các vị trí:
-
-- Business Analyst Intern
-- IT Business Analyst Intern
-- Implementation Intern
-- Product/Project Support Intern
-- Tester Intern có thiên hướng phân tích nghiệp vụ/UAT
-
----
+**Retail-DMS** là một web application mô phỏng hệ thống quản lý phân phối bán lẻ.
 
 ## 2. Business Problem
 
@@ -204,32 +193,4 @@ Bộ tài liệu BA nằm trong thư mục `docs/`:
 
 ---
 
-## 11. Suggested CV Description
-
-**Retail Distribution Management System (Retail-DMS) - BA/Implementation Project**  
-*PHP, MySQL, Docker, BRD, SRS, User Story, Use Case, Business Flow, ERD, UAT, Wireframe*
-
-- Phân tích bài toán quản lý phân phối bán lẻ gồm sản phẩm, khách hàng, đơn hàng, tồn kho và báo cáo doanh thu.
-- Xây dựng bộ tài liệu BA gồm BRD, SRS, User Stories, Use Case Document, Business Flow, ERD, Wireframe và UAT Test Cases.
-- Thiết kế quy trình Sales tạo đơn → Manager duyệt/từ chối → Warehouse xuất hàng → hệ thống cập nhật tồn kho và doanh thu.
-- Xây dựng ma trận phân quyền cho 4 vai trò: Admin, Manager, Sales và Warehouse.
-- Phát triển prototype web bằng PHP + MySQL, đóng gói Docker để dễ chạy demo và kiểm thử nghiệp vụ.
-
----
-
-## 12. Interview Pitch
-
-> Em xây dựng project Retail-DMS theo hướng BA/Implementation. Trong project này, em phân tích bài toán quản lý phân phối bán lẻ, viết BRD, SRS, User Story, Use Case, Business Flow, ERD, Wireframe và UAT Test Cases. Em cũng xây dựng prototype bằng PHP, MySQL và Docker để minh họa cách yêu cầu nghiệp vụ được chuyển thành chức năng phần mềm. Luồng chính của hệ thống là Sales tạo đơn, Manager duyệt, Warehouse xuất hàng, sau đó hệ thống cập nhật tồn kho và doanh thu.
-
----
-
-## 13. Notes for Production Improvement
-
-Đây là project portfolio/demo. Nếu triển khai production, có thể cải tiến thêm:
-
-- Thay MD5 bằng `password_hash()` và `password_verify()`.
-- Bổ sung CSRF token cho form POST.
-- Chuẩn hóa toàn bộ SQL bằng prepared statements.
-- Thêm audit log cho các thao tác duyệt/hủy/xuất hàng.
-- Thêm phân quyền chi tiết theo chi nhánh/kho.
-- Thêm export Excel/PDF cho báo cáo.
+## Project được thực hiện nhằm phục vụ cho bài tập lớn môn học "Phân tích và thiết kế hệ thống thông tin"
