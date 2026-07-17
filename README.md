@@ -176,7 +176,6 @@ Bộ tài liệu BA nằm trong thư mục `docs/`:
 
 | Document | Description |
 |---|---|
-| [BA Portfolio Index](docs/BA_Portfolio_Index.md) | Trang mục lục giúp nhà tuyển dụng xem nhanh toàn bộ tài liệu BA. |
 | [BRD - Business Requirements Document](docs/BRD.md) | Mô tả bài toán nghiệp vụ, mục tiêu, phạm vi và quy trình đề xuất. |
 | [SRS - Software Requirements Specification](docs/SRS.md) | Đặc tả yêu cầu phần mềm, chức năng, phi chức năng và phân quyền. |
 | [User Stories & Acceptance Criteria](docs/User_Stories.md) | Các user story theo vai trò và tiêu chí chấp nhận. |
